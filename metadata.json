@@ -1,0 +1,5 @@
+{
+  "name": "ViewShift Studio",
+  "description": "Generate consistent character variations, angles, and expressions from a single reference image using Gemini AI.",
+  "requestFramePermissions": []
+}
